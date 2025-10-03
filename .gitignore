@@ -1,0 +1,14 @@
+# Ambiente Virtual do Python
+.venv/
+venv/
+
+# Arquivos de Cache do Python
+__pycache__/
+*.pyc
+
+# Banco de Dados
+*.db
+
+# Arquivos de IDE (ex: VSCode, PyCharm)
+.vscode/
+.idea/
