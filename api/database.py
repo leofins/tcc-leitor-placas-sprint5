@@ -17,9 +17,13 @@ def setup_database():
 
     placas_iniciais = [
         ('ABC1234', 'AUTORIZADO'),
+        ('ABC1B34', 'NAO_AUTORIZADO'),
+        ('ABC1C34', 'AUTORIZADO'),
+        ('ABC1D34', 'AUTORIZADO'),
         ('XYZ5678', 'NAO_AUTORIZADO'),
         ('DEF9G12', 'AUTORIZADO'),
         ('OTM2X22', 'AUTORIZADO'),
+        ('OTM2022', 'NAO_AUTORIZADO'),
         ('DOK2A20', 'AUTORIZADO'),
         ('HQW5678', 'NAO_AUTORIZADO'),
         ('QRT4E56', 'AUTORIZADO')
@@ -38,4 +42,4 @@ def setup_database():
 if __name__ == '__main__':
     setup_database()
 
-# No terminal (que será Servidor): python api/database.py
+# No terminal: python api/database.py
